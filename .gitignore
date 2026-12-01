@@ -7,6 +7,6 @@ output
 build
 .classpath
 .project
-.settings
+settings
 *.class
 *.swp
